@@ -103,10 +103,7 @@
 
 ## SiliconFlow API 配置
 
-API Key 已配置在 .env 文件中：
-
-- SILICONFLOW_API_KEY=sk-zgofgtcwapfpmkyxllalurzffznftentimpcdvbefnjtccjk
-- SILICONFLOW_BASE_URL=https://api.siliconflow.cn/v1
+在.env中配置自己的api key，本项目以硅基流动配key
 
 页面路由
 
